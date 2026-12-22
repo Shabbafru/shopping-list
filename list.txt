@@ -10,3 +10,6 @@ weizenbier
 schokolade 2x
 kartoffeln
 sekt
+kaktus
+mehr bier
+fanta
