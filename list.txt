@@ -9,3 +9,6 @@ mehl
 weizenbier
 schokolade 2x
 kartoffeln
+kaktus
+mehr bier
+fanta
