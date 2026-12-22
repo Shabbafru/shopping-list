@@ -12,3 +12,4 @@ kartoffeln
 kaktus
 mehr bier
 fanta
+sekt
