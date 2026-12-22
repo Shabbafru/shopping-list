@@ -9,3 +9,4 @@ mehl
 weizenbier
 schokolade 2x
 kartoffeln
+Alkohol
