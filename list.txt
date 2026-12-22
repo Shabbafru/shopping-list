@@ -10,3 +10,5 @@ weizenbier
 schokolade 2x
 kartoffeln
 sekt
+cola
+
