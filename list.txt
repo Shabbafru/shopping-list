@@ -8,4 +8,5 @@ bier
 mehl
 weizenbier
 schokolade 2x
-kartoffeln
+Kartoffeln
+i kann nimma
